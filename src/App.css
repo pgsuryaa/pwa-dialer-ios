@@ -1,0 +1,135 @@
+.center-pad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.call-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  padding: 0;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  margin: 1rem auto;
+  box-shadow: 0 2px 8px rgba(40,167,69,0.2);
+  transition: background 0.2s;
+  font-size: 2rem;
+}
+.call-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.dialer-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #222;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.dialer-input {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.dialer-input input {
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #111;
+  color: #fff;
+  width: 70%;
+  text-align: center;
+}
+.delete-btn {
+  margin-left: 0.5rem;
+  font-size: 1.5rem;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.delete-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dial-pad {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.dial-row {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.dial-btn {
+  font-size: 1.5rem;
+  width: 60px;
+  height: 60px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.dial-btn:hover {
+  background: #444;
+}
+
+.call-btn {
+  margin: 1rem 0;
+  font-size: 1.2rem;
+  background: #28a745;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.call-btn:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+.history {
+  margin-top: 2rem;
+  background: #181818;
+  border-radius: 8px;
+  padding: 1rem;
+}
+.history h2 {
+  margin-bottom: 0.5rem;
+}
+.history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.history li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #333;
+  font-size: 1rem;
+}
+.history-time {
+  color: #888;
+  font-size: 0.9em;
+}
